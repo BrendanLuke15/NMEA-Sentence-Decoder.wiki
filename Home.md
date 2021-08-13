@@ -11,7 +11,7 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li>Validity (GGA Fix Quality & RMC Receiver Warning)</li>
       <li>Position (Lat (geodetic), Long, Alt (ASL), Cartesian (ECEF), Geoid Separation)</li>
       <li>Dilution of Precision (PDOP, HDOP, VDOP)</li>
-      <li>Ground Track (true) & Speed (knots)</li>
+      <li>Ground Track (true & magnetic) & Speed (knots)</li>
     </ul>
   </li>
   <li>GPX return:
@@ -20,9 +20,34 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li>Position (Lat (geodetic), Long, Alt (ASL))</li>
     </ul>
   </li>
+  <li>KML return:
+    <ul>
+      <li><i>work in progress</i></li>
+    </ul>
+  </li>
 </ul>
 
 ## Future Work:
-
+<ul>
+  <li>CSV (low priority):
+    <ul>
+      <li>Information about satellites</li>
+      <li>Distance</li>
+      <li>Elevation Gain/Loss</li>
+    </ul>
+  </li>
+  <li>GPX (low priority):
+    <ul>
+      <li>Track, speed, distance</li>
+    </ul>
+  </li>
+  <li>KML (<b>high priority</b>):
+    <ul>
+      <li>3D paths (w/ & w/o extended to ground, ground track)</li>
+      <li>Ground Speed, ground track, distance(?), time elapsed(?)</li>
+      <li>Cameras & Animations</li>
+    </ul>
+  </li>
+</ul>
 
 
