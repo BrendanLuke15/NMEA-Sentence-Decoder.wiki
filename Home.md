@@ -22,7 +22,7 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
   </li>
   <li>KML return:
     <ul>
-      <li><i>work in progress</i></li>
+      <li>3D Path</li>
     </ul>
   </li>
 </ul>
@@ -48,7 +48,7 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
   </li>
   <li>KML (<b>high priority</b>):
     <ul>
-      <li>3D paths (w/ & w/o extended to ground, ground track)</li>
+      <li>3D paths (w/o extended to ground, ground track)</li>
       <li>Ground Speed, ground track, distance(?), time elapsed(?)</li>
       <li>Cameras & Animations</li>
       <li>Aviation Units (ft, kts)</li>
