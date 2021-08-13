@@ -47,6 +47,7 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li>Ground Speed, ground track, distance(?), time elapsed(?)</li>
       <li>Cameras & Animations</li>
       <li>Aviation Units (ft, kts)</li>
+      <li>Customization (colours, thickness, etc) (<b>low priority</b>)</li>
     </ul>
   </li>
 </ul>
