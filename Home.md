@@ -29,6 +29,11 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
 
 ## Future Work:
 <ul>
+  <li>UI:
+    <ul>
+      <li><i>work in progress</i></li>
+    </ul>
+  </li>
   <li>CSV (low priority):
     <ul>
       <li>Information about satellites</li>
