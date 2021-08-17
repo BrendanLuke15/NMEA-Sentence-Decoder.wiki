@@ -23,6 +23,10 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
   <li>KML return:
     <ul>
       <li>3D Path</li>
+      <li>Ground Path</li>
+      <li>3D Path w/ extend to ground</li>
+      <li>Track points (hidden by default)</li>
+      <li>Track (gx namespace)</li>
     </ul>
   </li>
 </ul>
@@ -34,25 +38,24 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li><i>work in progress</i></li>
     </ul>
   </li>
-  <li>CSV (low priority):
+  <li>CSV:
     <ul>
       <li>Information about satellites</li>
       <li>Distance</li>
       <li>Elevation Gain/Loss</li>
     </ul>
   </li>
-  <li>GPX (low priority):
+  <li>GPX:
     <ul>
       <li>Track, speed, distance</li>
     </ul>
   </li>
-  <li>KML (<b>high priority</b>):
+  <li>KML:
     <ul>
-      <li>3D paths (w/o extended to ground, ground track)</li>
-      <li>Ground Speed, ground track, distance(?), time elapsed(?)</li>
+      <li>distance(?), time elapsed(?)</li>
       <li>Cameras & Animations</li>
       <li>Aviation Units (ft, kts)</li>
-      <li>Customization (colours, thickness, etc) (<b>low priority</b>)</li>
+      <li>Customization (colours, thickness, etc)</li>
     </ul>
   </li>
 </ul>
