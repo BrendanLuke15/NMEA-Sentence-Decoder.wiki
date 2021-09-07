@@ -58,6 +58,11 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li>Customization (colours, thickness, etc)</li>
     </ul>
   </li>
+  <li>Other features:
+    <ul>
+      <li>Stationary mode (drift and positional averaging)</li>
+    </ul>
+  </li>
 </ul>
 
 
