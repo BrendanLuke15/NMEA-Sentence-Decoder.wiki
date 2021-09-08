@@ -29,6 +29,11 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
       <li>Track (gx namespace)</li>
     </ul>
   </li>
+  <li>Stationary Mode:
+    <ul>
+      <li>Button :)</li>
+    </ul>
+  </li>
 </ul>
 
 ## Future Work:
@@ -61,6 +66,7 @@ This project provides a tool to translate raw GNSS outputs (NMEA Sentences) to C
   <li>Other features:
     <ul>
       <li>Stationary mode (drift and positional averaging)</li>
+      <li>In browser data visualization</li>
     </ul>
   </li>
 </ul>
